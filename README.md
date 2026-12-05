@@ -1,21 +1,20 @@
-# Corporate Gifting – Landing Page
+# Corporate Gifting — Landing Page
 
-Static landing page (HTML + CSS + vanilla JS), no build step. Deployed on Vercel from the `main` branch.
+The official landing page for the Corporate Gifting platform: gifting CRM, branded client portals and B2B catalogue website.
+
+It's a static site (HTML, CSS and plain JavaScript) with no build step, deployed on Vercel.
 
 ## Files
-- `index.html` – page content and SEO meta
-- `styles.css` – design tokens (colours, fonts) at the top in `:root`
-- `script.js` – nav, scroll reveal animations, counters, form validation
-- `vercel.json` – headers and clean URLs
+- `index.html`: page content, SEO meta and the inline SVG icons
+- `styles.css`: design tokens (colours, font) at the top in `:root`
+- `script.js`: header, mobile menu, scroll fade-ins and demo form validation
+- `vercel.json`: security headers and clean URLs
 
-## Before going live
-- **Brand:** "Corporate Gifting" is a placeholder name. Search and replace it in `index.html`.
-- **Testimonials, client names and stats:** these are samples. Replace them with real ones.
-- **Contact email:** replace `hello@example.com` in the footer.
-- **Lead form:** right now it validates and shows a thank-you message, but it doesn't send the lead anywhere. To connect it, post the form data to your CRM, a webhook or an email service in `script.js` (look for "Placeholder").
+## Before launch
+- **Demo form:** it validates the fields and shows a thank-you message, but it doesn't send the details anywhere yet. Connect it to the CRM, an email service or a webhook in `script.js`.
+- **Product screens:** the screens on the page use sample data (company names, order numbers and amounts).
+- **Contact details:** add your phone, WhatsApp and email to the footer if you want them shown.
 
-## Photos
-Real photos from Unsplash (free licence), loaded from images.unsplash.com.
-
-## Run locally
-Open `index.html` in a browser, or run `npx serve .`
+## Deploy
+1. Push to `main`.
+2. Vercel's automatic Git deploys are blocked because the commit author isn't a member of the Vercel team. Create a production deployment of the commit from the Vercel project instead.
