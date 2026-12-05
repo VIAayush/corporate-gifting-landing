@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preconnect" href="https://images.unsplash.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css" />
   <script type="application/ld+json">
   {
@@ -32,9 +32,10 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- SVG icon sprite -->
+  <!-- Icon sprite -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
     <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="i-users" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></g></symbol>
     <symbol id="i-building" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01"/></g></symbol>
@@ -45,11 +46,9 @@
     <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
     <symbol id="i-folder" viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
     <symbol id="i-rupee" viewBox="0 0 24 24"><path d="M6 3h12M6 8h12M6 13l8.5 8M6 13h3a5 5 0 0 0 0-10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-    <symbol id="i-gift" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></g></symbol>
-    <symbol id="i-layers" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></g></symbol>
-    <symbol id="i-checklist" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></g></symbol>
-    <symbol id="i-box" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.7l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.7l7 4a2 2 0 0 0 2 0l7-4a2 2 0 0 0 1-1.7z"/><path d="M3.3 7 12 12l8.7-5M12 22V12"/></g></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></g></symbol>
     <symbol id="i-image" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></g></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.7l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.7l7 4a2 2 0 0 0 2 0l7-4a2 2 0 0 0 1-1.7z"/><path d="M3.3 7 12 12l8.7-5M12 22V12"/></g></symbol>
     <symbol id="i-truck" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M1 3h15v13H1zM16 8h4l3 3v5h-7z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></g></symbol>
     <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
     <symbol id="i-eye-off" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17.9 17.9A10 10 0 0 1 12 20c-7 0-11-8-11-8a18.5 18.5 0 0 1 5.1-5.9M9.9 4.2A9 9 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.2 3.2M14.1 14.1a3 3 0 1 1-4.2-4.2M1 1l22 22"/></g></symbol>
@@ -57,8 +56,9 @@
     <symbol id="i-bell" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0"/></g></symbol>
     <symbol id="i-device" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></g></symbol>
     <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M18 10h-1.3A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
-    <symbol id="i-target" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></g></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z" fill="currentColor"/></symbol>
     <symbol id="i-calendar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></g></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></g></symbol>
   </svg>
 
   <!-- ================= HEADER ================= -->
@@ -70,10 +70,10 @@
       </a>
       <nav class="nav" aria-label="Primary">
         <a href="#platform">Platform</a>
-        <a href="#workflow">How it works</a>
         <a href="#features">Features</a>
-        <a href="#teams">For your teams</a>
-        <a href="#onboarding">Onboarding</a>
+        <a href="#workflow">How it works</a>
+        <a href="#compare">Why us</a>
+        <a href="#pricing">Pricing</a>
         <a href="#faq">FAQ</a>
       </nav>
       <div class="header__cta">
@@ -82,120 +82,190 @@
       </div>
     </div>
     <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile" hidden>
-      <a href="#platform">Platform</a><a href="#workflow">How it works</a><a href="#features">Features</a><a href="#teams">For your teams</a><a href="#onboarding">Onboarding</a><a href="#faq">FAQ</a>
+      <a href="#platform">Platform</a><a href="#features">Features</a><a href="#workflow">How it works</a><a href="#compare">Why us</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a>
       <a href="#demo" class="btn btn--primary">Book a demo</a>
     </nav>
   </header>
 
   <main id="main">
-    <!-- ================= HERO ================= -->
-    <section class="hero">
+    <!-- ================= HERO with demo form ================= -->
+    <section class="hero" id="demo">
+      <div class="hero__bg" aria-hidden="true"><span class="orb orb--1"></span><span class="orb orb--2"></span><span class="orb orb--3"></span><span class="grid-lines"></span></div>
       <div class="container hero__inner">
         <div class="hero__copy">
-          <p class="eyebrow fade">The platform for corporate gifting businesses</p>
-          <h1 class="fade">Your entire gifting business, on one platform.</h1>
-          <p class="hero__lead fade">A gifting CRM for your team, a branded portal for every corporate client and a B2B catalogue website for new buyers. From client brief to payment — connected.</p>
-          <div class="hero__actions fade">
-            <a href="#demo" class="btn btn--primary btn--lg">Book a free demo <svg width="18" height="18"><use href="#i-arrow"/></svg></a>
-            <a href="#platform" class="btn btn--secondary btn--lg">See the platform</a>
-          </div>
-          <ul class="hero__meta fade">
-            <li><svg width="16" height="16"><use href="#i-check"/></svg> Live at a Bengaluru corporate gifting company</li>
-            <li><svg width="16" height="16"><use href="#i-check"/></svg> Works on Android, iPhone and desktop</li>
+          <a href="#platform" class="announce fade"><span class="announce__tag">New</span> Branded client portals with mockup approvals <svg width="14" height="14"><use href="#i-arrow"/></svg></a>
+          <h1 class="fade">Run your entire gifting business on <span class="grad">one platform.</span></h1>
+          <p class="hero__lead fade">A gifting CRM for your team, a branded portal for every corporate client and a B2B catalogue website for new buyers — from client brief to payment, connected.</p>
+          <ul class="hero__points fade">
+            <li><span><svg width="14" height="14"><use href="#i-check"/></svg></span>Quotes, orders, samples, vendors and invoices in one place</li>
+            <li><span><svg width="14" height="14"><use href="#i-check"/></svg></span>Every corporate client gets their own branded portal</li>
+            <li><span><svg width="14" height="14"><use href="#i-check"/></svg></span>Works on Android, iPhone and desktop</li>
           </ul>
+          <div class="hero__proof fade">
+            <span class="proof-ico" aria-hidden="true"><svg width="18" height="18"><use href="#i-building"/></svg></span>
+            <p>Already running at a <b>Bengaluru corporate gifting company</b>.</p>
+          </div>
         </div>
 
-        <!-- Product mockup: CRM dashboard -->
-        <div class="hero__visual fade" aria-hidden="true">
+        <div class="form-card fade" id="demo-card">
+          <div class="form-card__glow" aria-hidden="true"></div>
+          <div class="form-card__head">
+            <span class="badge"><svg width="12" height="12"><use href="#i-spark"/></svg> Free · 30 minutes</span>
+            <h2>Book your free demo</h2>
+            <p>See the CRM, client portal and catalogue website running on real gifting workflows.</p>
+          </div>
+          <form id="demo-form" novalidate>
+            <div class="row2">
+              <div class="field"><label for="f-name">Full name</label><input id="f-name" name="name" type="text" autocomplete="name" placeholder="Priya Sharma" required /><small class="err"></small></div>
+              <div class="field"><label for="f-company">Company</label><input id="f-company" name="company" type="text" autocomplete="organization" placeholder="Your gifting business" required /><small class="err"></small></div>
+            </div>
+            <div class="row2">
+              <div class="field"><label for="f-phone">WhatsApp number</label><div class="phone-in"><span>+91</span><input id="f-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="98765 43210" required /></div><small class="err"></small></div>
+              <div class="field"><label for="f-email">Work email</label><input id="f-email" name="email" type="email" autocomplete="email" placeholder="you@company.com" required /><small class="err"></small></div>
+            </div>
+            <div class="field"><label for="f-size">Team size</label>
+              <select id="f-size" name="team" required><option value="">Select team size</option><option>1 – 5 people</option><option>6 – 20 people</option><option>21 – 50 people</option><option>50+ people</option></select><small class="err"></small></div>
+            <button type="submit" class="btn btn--primary btn--lg btn--block">Book my free demo <svg width="18" height="18"><use href="#i-arrow"/></svg></button>
+            <p class="form-note"><svg width="14" height="14"><use href="#i-shield"/></svg> No commitment. We reply within one working day.</p>
+          </form>
+          <div class="form-done" hidden tabindex="-1">
+            <span class="form-done__icon"><svg width="28" height="28"><use href="#i-check"/></svg></span>
+            <h3>You’re booked in!</h3>
+            <p>We’ll contact you on WhatsApp within one working day to fix a time for your demo.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product showcase -->
+      <div class="container showcase">
+        <div class="showcase__frame tilt" aria-hidden="true">
           <div class="window">
-            <div class="window__bar"><span></span><span></span><span></span><em>app.corporategifting · Dashboard</em></div>
+            <div class="window__bar"><span></span><span></span><span></span><em>app.corporategifting.in/crm/dashboard</em></div>
             <div class="app">
               <aside class="app__side">
                 <div class="app__brand"><i></i> Your Brand</div>
                 <p class="app__group">Sales</p>
                 <span class="app__link is-on">Dashboard</span><span class="app__link">Leads</span><span class="app__link">Requirements</span><span class="app__link">Quotations</span>
                 <p class="app__group">Operations</p>
-                <span class="app__link">Orders</span><span class="app__link">Order board</span><span class="app__link">Samples</span>
+                <span class="app__link">Orders</span><span class="app__link">Order board</span><span class="app__link">Samples</span><span class="app__link">Vendors</span>
                 <p class="app__group">Finance</p>
-                <span class="app__link">Invoices</span>
+                <span class="app__link">Invoices</span><span class="app__link">Payments</span>
               </aside>
               <div class="app__main">
-                <div class="app__head"><b>Good morning, Ananya</b><span class="chip chip--blue">This month</span></div>
+                <div class="app__head"><div><b>Good morning, Ananya</b><small>Here’s your gifting business today</small></div><span class="chip">December</span></div>
                 <div class="kpis">
-                  <div class="kpi"><small>Open quotes</small><b>18</b><em class="up">₹14.2L</em></div>
+                  <div class="kpi"><small>Open quotes</small><b>18</b><em class="up">₹14.2L pipeline</em></div>
                   <div class="kpi"><small>Active orders</small><b>27</b><em>6 in production</em></div>
+                  <div class="kpi"><small>Delivered this month</small><b>41</b><em class="up">96% on time</em></div>
                   <div class="kpi"><small>Receivables</small><b>₹8.6L</b><em class="warn">3 overdue</em></div>
                 </div>
-                <div class="table">
-                  <div class="table__row table__row--head"><span>Order</span><span>Client</span><span>Stage</span><span>Value</span></div>
-                  <div class="table__row"><span>SO-1042</span><span>Northwind Labs</span><span><i class="pill pill--violet">Mockup</i></span><span>₹2,18,300</span></div>
-                  <div class="table__row"><span>SO-1041</span><span>Bluepeak Fintech</span><span><i class="pill pill--amber">Production</i></span><span>₹95,875</span></div>
-                  <div class="table__row"><span>SO-1039</span><span>Arcadia Tech</span><span><i class="pill pill--blue">Dispatch</i></span><span>₹56,640</span></div>
-                  <div class="table__row"><span>SO-1036</span><span>Fernway Pharma</span><span><i class="pill pill--green">Delivered</i></span><span>₹1,62,840</span></div>
-                  <div class="table__row"><span>SO-1035</span><span>Kestrel &amp; Co</span><span><i class="pill pill--green">Delivered</i></span><span>₹74,300</span></div>
+                <div class="app__cols">
+                  <div class="table">
+                    <div class="table__row table__row--head"><span>Order</span><span>Client</span><span>Stage</span><span>Value</span></div>
+                    <div class="table__row"><span>SO-1042</span><span>Northwind Labs</span><span><i class="pill pill--violet">Mockup</i></span><span>₹2,18,300</span></div>
+                    <div class="table__row"><span>SO-1041</span><span>Bluepeak Fintech</span><span><i class="pill pill--amber">Production</i></span><span>₹95,875</span></div>
+                    <div class="table__row"><span>SO-1039</span><span>Arcadia Tech</span><span><i class="pill pill--blue">Dispatch</i></span><span>₹56,640</span></div>
+                    <div class="table__row"><span>SO-1036</span><span>Fernway Pharma</span><span><i class="pill pill--green">Delivered</i></span><span>₹1,62,840</span></div>
+                    <div class="table__row"><span>SO-1035</span><span>Kestrel &amp; Co</span><span><i class="pill pill--green">Delivered</i></span><span>₹74,300</span></div>
+                  </div>
+                  <div class="chart">
+                    <div class="chart__head"><b>Revenue</b><small>Last 6 months</small></div>
+                    <svg viewBox="0 0 220 110" class="chart__svg" preserveAspectRatio="none">
+                      <defs><linearGradient id="cg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#4F6BFF" stop-opacity=".35"/><stop offset="1" stop-color="#4F6BFF" stop-opacity="0"/></linearGradient></defs>
+                      <path d="M0 88 L37 76 L73 80 L110 58 L147 46 L183 30 L220 18 L220 110 L0 110 Z" fill="url(#cg)"/>
+                      <path class="chart__line" d="M0 88 L37 76 L73 80 L110 58 L147 46 L183 30 L220 18" fill="none" stroke="#4F6BFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <div class="chart__foot"><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span></div>
+                  </div>
                 </div>
-                <div class="app__foot"><span>Pipeline this month</span><div class="meter"><i style="width:62%"></i></div><b>62% to goal</b></div>
               </div>
             </div>
           </div>
-          <div class="float-card float-card--quote">
+          <div class="float-card float-card--a">
             <span class="float-card__icon float-card__icon--green"><svg width="16" height="16"><use href="#i-check"/></svg></span>
-            <div><b>Quote Q-2058 accepted</b><small>Order created automatically</small></div>
+            <div><b>Quote Q-2058 accepted</b><small>Order SO-1043 created automatically</small></div>
           </div>
-          <div class="float-card float-card--portal">
+          <div class="float-card float-card--b">
             <img src="https://images.unsplash.com/photo-1674620213535-9b2a2553ef40?auto=format&fit=crop&w=120&h=120&q=70" alt="" width="40" height="40" />
-            <div><b>Client portal</b><small>Northwind approved the mockup</small></div>
+            <div><b>Northwind approved the mockup</b><small>via their client portal · 2m ago</small></div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ================= PROBLEM ================= -->
-    <section class="section section--muted" id="problem">
-      <div class="container">
-        <div class="section-head center fade">
-          <p class="eyebrow">The problem</p>
-          <h2>A gifting order lives in six places at once.</h2>
-          <p class="lead">Every “where is my order?” means someone pieces the answer together by hand.</p>
-        </div>
-        <div class="scatter fade">
-          <div class="scatter__item"><span class="ico"><svg width="20" height="20"><use href="#i-chat"/></svg></span><div><b>WhatsApp</b><small>The client brief</small></div></div>
-          <div class="scatter__item"><span class="ico"><svg width="20" height="20"><use href="#i-sheet"/></svg></span><div><b>Excel</b><small>The quotation</small></div></div>
-          <div class="scatter__item"><span class="ico"><svg width="20" height="20"><use href="#i-mail"/></svg></span><div><b>Email</b><small>The approval</small></div></div>
-          <div class="scatter__item"><span class="ico"><svg width="20" height="20"><use href="#i-phone"/></svg></span><div><b>Phone notes</b><small>The courier number</small></div></div>
-          <div class="scatter__item"><span class="ico"><svg width="20" height="20"><use href="#i-folder"/></svg></span><div><b>Shared folders</b><small>Samples &amp; mockups</small></div></div>
-          <div class="scatter__item"><span class="ico"><svg width="20" height="20"><use href="#i-rupee"/></svg></span><div><b>Accounting</b><small>Invoice &amp; payment</small></div></div>
-        </div>
-        <p class="scatter__answer fade">With Corporate Gifting, it’s <b>one record per order</b> — brief, quote, costing, mockups, vendors, courier and invoice together.</p>
+    <!-- ================= STATS STRIP ================= -->
+    <section class="stats" aria-label="Platform at a glance">
+      <div class="container stats__grid">
+        <div class="stat fade"><b data-count="3">3</b><span>connected apps — CRM, client portal and website</span></div>
+        <div class="stat fade"><b data-count="8">8</b><span>workflow stages, from brief to payment</span></div>
+        <div class="stat fade"><b data-count="7">7</b><span>user roles with their own access</span></div>
+        <div class="stat fade"><b data-count="1">1</b><span>record per order — nothing re-typed</span></div>
       </div>
     </section>
 
-    <!-- ================= PLATFORM (3 parts) ================= -->
-    <section class="section" id="platform">
+    <!-- ================= BEFORE / AFTER ================= -->
+    <section class="section" id="problem">
       <div class="container">
         <div class="section-head center fade">
-          <p class="eyebrow">The platform</p>
-          <h2>One platform. Three doors.</h2>
-          <p class="lead">Everything runs on one cloud system, installable as an app on Android, iPhone and desktop.</p>
+          <span class="eyebrow">The problem</span>
+          <h2>A gifting order lives in <span class="grad">six places</span> at once.</h2>
+          <p class="lead">Every “where is my order?” means someone pieces the answer together by hand. Corporate Gifting brings it into one record.</p>
+        </div>
+        <div class="ba">
+          <div class="ba__col ba__col--before fade">
+            <p class="ba__label"><span class="dot dot--red"></span> Today</p>
+            <div class="ba__chips">
+              <div class="ba__chip"><svg width="18" height="18"><use href="#i-chat"/></svg><div><b>WhatsApp</b><small>The client brief</small></div></div>
+              <div class="ba__chip"><svg width="18" height="18"><use href="#i-sheet"/></svg><div><b>Excel</b><small>The quotation</small></div></div>
+              <div class="ba__chip"><svg width="18" height="18"><use href="#i-mail"/></svg><div><b>Email</b><small>The approval</small></div></div>
+              <div class="ba__chip"><svg width="18" height="18"><use href="#i-phone"/></svg><div><b>Phone notes</b><small>The courier number</small></div></div>
+              <div class="ba__chip"><svg width="18" height="18"><use href="#i-folder"/></svg><div><b>Shared folders</b><small>Samples &amp; mockups</small></div></div>
+              <div class="ba__chip"><svg width="18" height="18"><use href="#i-rupee"/></svg><div><b>Accounting</b><small>Invoice &amp; payment</small></div></div>
+            </div>
+          </div>
+          <div class="ba__arrow" aria-hidden="true"><svg width="22" height="22"><use href="#i-arrow"/></svg></div>
+          <div class="ba__col ba__col--after fade">
+            <p class="ba__label"><span class="dot dot--green"></span> With Corporate Gifting</p>
+            <div class="record">
+              <div class="record__head"><div><small>Order</small><b>SO-1042 · Northwind Labs</b></div><i class="pill pill--violet">Mockup</i></div>
+              <div class="record__row"><span>Brief</span><b>200 welcome kits · ₹1,500 / kit</b></div>
+              <div class="record__row"><span>Quote</span><b>Q-2058 · accepted in portal</b></div>
+              <div class="record__row"><span>Mockup</span><b>Approved by client</b></div>
+              <div class="record__row"><span>Vendor</span><b>Print partner · due 12 Dec</b></div>
+              <div class="record__row"><span>Courier</span><b>Tracking linked</b></div>
+              <div class="record__row"><span>Invoice</span><b>INV-0318 · raised from order</b></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PLATFORM ================= -->
+    <section class="section section--tint" id="platform">
+      <div class="container">
+        <div class="section-head center fade">
+          <span class="eyebrow">The platform</span>
+          <h2>One platform. <span class="grad">Three doors.</span></h2>
+          <p class="lead">Your team, your clients and new buyers — all working from the same live data.</p>
         </div>
         <div class="doors">
           <article class="door fade">
             <span class="door__icon"><svg width="22" height="22"><use href="#i-users"/></svg></span>
-            <p class="door__who">For your team</p>
+            <span class="door__who">For your team</span>
             <h3>Gifting CRM</h3>
-            <p>Leads, requirements, quotes, orders, samples, vendors, invoices and payments — connected in one place.</p>
-            <ul class="list"><li>Lead pipeline and goal tracking</li><li>Order board from procurement to delivery</li><li>Invoices, receivables and GST reports</li></ul>
+            <p>Leads, requirements, quotes, orders, samples, vendors, invoices and payments — connected.</p>
+            <ul class="list"><li>Lead pipeline and goal tracking</li><li>Order board, procurement to delivery</li><li>Invoices, receivables and GST reports</li></ul>
           </article>
-          <article class="door door--featured fade">
+          <article class="door door--hl fade">
             <span class="door__icon"><svg width="22" height="22"><use href="#i-building"/></svg></span>
-            <p class="door__who">For your clients</p>
+            <span class="door__who">For your clients</span>
             <h3>Branded client portals</h3>
             <p>Each corporate client gets its own portal with its own catalogue, quotes, orders and documents.</p>
-            <ul class="list"><li>Catalogue at the prices you agreed</li><li>Shortlist gifts and request quotes</li><li>Accept quotes, track orders, download invoices</li></ul>
+            <ul class="list"><li>Catalogue at the prices you agreed</li><li>Shortlist gifts and request quotes</li><li>Accept quotes, track orders, get invoices</li></ul>
           </article>
           <article class="door fade">
             <span class="door__icon"><svg width="22" height="22"><use href="#i-globe"/></svg></span>
-            <p class="door__who">For new buyers</p>
+            <span class="door__who">For new buyers</span>
             <h3>B2B catalogue website</h3>
             <p>Visitors browse your full range and send enquiries that land straight in your CRM.</p>
             <ul class="list"><li>Your full catalogue, beautifully presented</li><li>Prices shown only after login</li><li>Every enquiry captured as a lead</li></ul>
@@ -204,242 +274,238 @@
       </div>
     </section>
 
-    <!-- ================= WORKFLOW ================= -->
-    <section class="section section--muted" id="workflow">
-      <div class="container">
-        <div class="section-head center fade">
-          <p class="eyebrow">How it works</p>
-          <h2>Client brief to payment, with no re-keying.</h2>
-        </div>
-        <ol class="flow fade">
-          <li><span>01</span>Brief</li><li><span>02</span>Catalogue</li><li><span>03</span>Quotation</li><li><span>04</span>Order</li><li><span>05</span>Branding</li><li><span>06</span>Dispatch</li><li><span>07</span>Invoice</li><li><span>08</span>Payment</li>
-        </ol>
-        <div class="flow__benefits">
-          <div class="benefit fade"><h3>Quote to order in one click</h3><p>Items, tax and prices carry straight through from the accepted quote to the order and invoice.</p></div>
-          <div class="benefit fade"><h3>One record per order</h3><p>Costing, vendors, courier, mockups and invoice live together on the order.</p></div>
-          <div class="benefit fade"><h3>Clients follow along</h3><p>Your clients see live order status in their own portal — fewer “any update?” calls.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= FEATURES (alternating) ================= -->
+    <!-- ================= BENTO FEATURES ================= -->
     <section class="section" id="features">
       <div class="container">
         <div class="section-head center fade">
-          <p class="eyebrow">Features</p>
-          <h2>Made for how gifting businesses work.</h2>
+          <span class="eyebrow">Features</span>
+          <h2>Made for how <span class="grad">gifting businesses</span> work.</h2>
           <p class="lead">Not a generic CRM with gifting bolted on. Every screen is built around briefs, catalogues, mockups and deliveries.</p>
         </div>
 
-        <!-- Feature 1: Quotations -->
-        <div class="feature">
-          <div class="feature__copy fade">
-            <span class="tag">Quotations</span>
-            <h3>Professional quotes in minutes, not hours.</h3>
-            <p>Build a quote from the client’s shortlist, set per-unit discounts, and let GST and totals calculate themselves. Share a branded PDF or let the client accept it in their portal.</p>
-            <ul class="list"><li>Per-unit and order-level discounts</li><li>GST worked out line by line</li><li>Accepted quote becomes an order automatically</li></ul>
-          </div>
-          <div class="feature__visual fade" aria-hidden="true">
-            <div class="card quote">
-              <div class="quote__head"><div><small>Quotation</small><b>Q-2058 · Northwind Labs</b></div><i class="pill pill--green">Accepted</i></div>
-              <div class="quote__line"><img src="https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=96&h=96&q=70" alt="" /><div><b>Canvas tote, screen print</b><small>200 × ₹420</small></div><span>₹84,000</span></div>
-              <div class="quote__line"><img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=96&h=96&q=70" alt="" /><div><b>Steel bottle, laser engraved</b><small>200 × ₹640</small></div><span>₹1,28,000</span></div>
-              <div class="quote__line"><img src="https://images.unsplash.com/photo-1471107340929-a87cd0f5b5f3?auto=format&fit=crop&w=96&h=96&q=70" alt="" /><div><b>Notebook &amp; pen set</b><small>200 × ₹380</small></div><span>₹76,000</span></div>
-              <div class="quote__sum"><span>Subtotal</span><span>₹2,88,000</span></div>
-              <div class="quote__sum"><span>Discount (5%)</span><span>− ₹14,400</span></div>
-              <div class="quote__sum"><span>GST (18%)</span><span>₹49,248</span></div>
-              <div class="quote__total"><span>Total</span><b>₹3,22,848</b></div>
+        <div class="bento">
+          <!-- Quotations -->
+          <article class="tile tile--wide fade">
+            <div class="tile__copy">
+              <span class="tag">Quotations</span>
+              <h3>Professional quotes in minutes, not hours.</h3>
+              <p>Build from the client’s shortlist, add per-unit discounts and let GST and totals calculate themselves. The accepted quote becomes an order automatically.</p>
             </div>
-          </div>
-        </div>
+            <div class="tile__ui" aria-hidden="true">
+              <div class="card quote">
+                <div class="quote__head"><div><small>Quotation</small><b>Q-2058 · Northwind Labs</b></div><i class="pill pill--green">Accepted</i></div>
+                <div class="quote__line"><img src="https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=96&h=96&q=70" alt="" /><div><b>Canvas tote, screen print</b><small>200 × ₹420</small></div><span>₹84,000</span></div>
+                <div class="quote__line"><img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=96&h=96&q=70" alt="" /><div><b>Steel bottle, engraved</b><small>200 × ₹640</small></div><span>₹1,28,000</span></div>
+                <div class="quote__line"><img src="https://images.unsplash.com/photo-1471107340929-a87cd0f5b5f3?auto=format&fit=crop&w=96&h=96&q=70" alt="" /><div><b>Notebook &amp; pen set</b><small>200 × ₹380</small></div><span>₹76,000</span></div>
+                <div class="quote__sum"><span>Discount (5%)</span><span>− ₹14,400</span></div>
+                <div class="quote__sum"><span>GST (18%)</span><span>₹49,248</span></div>
+                <div class="quote__total"><span>Total</span><b>₹3,22,848</b></div>
+              </div>
+            </div>
+          </article>
 
-        <!-- Feature 2: Order board -->
-        <div class="feature feature--reverse">
-          <div class="feature__copy fade">
-            <span class="tag">Operations</span>
+          <!-- Mockups -->
+          <article class="tile fade">
+            <span class="tag">Mockup approvals</span>
+            <h3>Clients sign off branding in their portal.</h3>
+            <div class="mock-ui" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1516390118834-21602d501886?auto=format&fit=crop&w=500&h=300&q=70" alt="" />
+              <div class="mock-ui__bar"><span>Mug · front print v2</span><b class="pill pill--green">Approved</b></div>
+            </div>
+          </article>
+
+          <!-- Order board -->
+          <article class="tile fade">
+            <span class="tag">Order board</span>
             <h3>Every order, every stage, at a glance.</h3>
-            <p>See all orders on a list or kanban board — from procurement to mockup, production, packaging and dispatch. Flags show what’s on track, at risk or delayed before a client has to ask.</p>
-            <ul class="list"><li>Procurement-to-delivery stages</li><li>On track, at risk and delayed flags</li><li>Order costing and gross profit</li></ul>
-          </div>
-          <div class="feature__visual fade" aria-hidden="true">
-            <div class="card board">
-              <div class="board__col"><p>Procurement <em>4</em></p>
-                <div class="ticket"><b>SO-1044</b><small>Lumen Labs · 120 kits</small><i class="flag flag--ok">On track</i></div>
-                <div class="ticket"><b>SO-1043</b><small>Orbitly · 60 hampers</small><i class="flag flag--risk">At risk</i></div>
-              </div>
-              <div class="board__col"><p>Mockup <em>2</em></p>
-                <div class="ticket"><b>SO-1042</b><small>Northwind · 200 totes</small><i class="flag flag--ok">On track</i></div>
-              </div>
-              <div class="board__col"><p>Production <em>6</em></p>
-                <div class="ticket"><b>SO-1041</b><small>Bluepeak · 300 bottles</small><i class="flag flag--late">Delayed</i></div>
-                <div class="ticket"><b>SO-1040</b><small>Kestrel · 80 boxes</small><i class="flag flag--ok">On track</i></div>
-              </div>
-              <div class="board__col"><p>Dispatch <em>3</em></p>
-                <div class="ticket"><b>SO-1039</b><small>Arcadia · 18 cities</small><i class="flag flag--ok">On track</i></div>
+            <div class="mini-board" aria-hidden="true">
+              <div><p>Procurement</p><i class="t"><b>SO-1044</b><em class="flag flag--ok">On track</em></i><i class="t"><b>SO-1043</b><em class="flag flag--risk">At risk</em></i></div>
+              <div><p>Production</p><i class="t"><b>SO-1041</b><em class="flag flag--late">Delayed</em></i><i class="t"><b>SO-1040</b><em class="flag flag--ok">On track</em></i></div>
+              <div><p>Dispatch</p><i class="t"><b>SO-1039</b><em class="flag flag--ok">On track</em></i></div>
+            </div>
+          </article>
+
+          <!-- Client portal -->
+          <article class="tile tile--wide tile--rev fade">
+            <div class="tile__copy">
+              <span class="tag">Client portal</span>
+              <h3>A branded portal for every corporate client.</h3>
+              <p>Clients see their own catalogue at agreed prices, shortlist gifts, request quotes, approve mockups and track orders — no email chains. Control sign-ups with email-domain rules and approvals.</p>
+            </div>
+            <div class="tile__ui" aria-hidden="true">
+              <div class="card portal">
+                <div class="portal__top"><span class="portal__logo">N</span><b>Northwind Labs</b><span class="portal__nav">Gifts · Quotes · Orders · Team</span></div>
+                <div class="portal__grid">
+                  <div class="product"><img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=300&h=220&q=70" alt="" /><b>Signature box</b><small>₹1,850</small></div>
+                  <div class="product"><img src="https://images.unsplash.com/photo-1773450970904-33e29acd047e?auto=format&fit=crop&w=300&h=220&q=70" alt="" /><b>Gourmet hamper</b><small>₹2,400</small></div>
+                  <div class="product"><img src="https://images.unsplash.com/photo-1608755728617-aefab37d2edd?auto=format&fit=crop&w=300&h=220&q=70" alt="" /><b>Festive set</b><small>₹1,200</small></div>
+                </div>
+                <div class="portal__status"><span>SO-1042 · 200 kits</span><div class="track"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div><em>In production</em></div>
               </div>
             </div>
-          </div>
-        </div>
+          </article>
 
-        <!-- Feature 3: Client portal -->
-        <div class="feature">
-          <div class="feature__copy fade">
-            <span class="tag">Client portal</span>
-            <h3>A branded portal for every corporate client.</h3>
-            <p>Your clients log in to their own space with their company’s catalogue at the prices you agreed. They shortlist gifts, request quotes, approve mockups and track orders — without a single email chain.</p>
-            <ul class="list"><li>Company-specific catalogue and pricing</li><li>Email-domain sign-up with approval control</li><li>Client admins invite their own team</li></ul>
-          </div>
-          <div class="feature__visual fade" aria-hidden="true">
-            <div class="card portal">
-              <div class="portal__top"><span class="portal__logo">N</span><b>Northwind Labs</b><span class="portal__nav">Gifts · Quotes · Orders · Team</span></div>
-              <div class="portal__grid">
-                <div class="product"><img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=300&h=220&q=70" alt="" /><b>Signature gift box</b><small>₹1,850 · MOQ 50</small></div>
-                <div class="product"><img src="https://images.unsplash.com/photo-1773450970904-33e29acd047e?auto=format&fit=crop&w=300&h=220&q=70" alt="" /><b>Gourmet hamper</b><small>₹2,400 · MOQ 25</small></div>
-                <div class="product"><img src="https://images.unsplash.com/photo-1516390118834-21602d501886?auto=format&fit=crop&w=300&h=220&q=70" alt="" /><b>Branded mug</b><small>₹350 · MOQ 100</small></div>
-              </div>
-              <div class="portal__status"><span>SO-1042 · 200 totes</span><div class="track"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div><em>Mockup approved</em></div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Feature 4: Finance -->
-        <div class="feature feature--reverse">
-          <div class="feature__copy fade">
+          <!-- Finance -->
+          <article class="tile fade">
             <span class="tag">Finance</span>
-            <h3>Invoices, payments and GST — without the spreadsheet.</h3>
-            <p>Raise GST-ready invoices from the order, record payments and see exactly who owes what. Payables by vendor and receivables aging keep cash flow in view.</p>
-            <ul class="list"><li>Invoices and payment status</li><li>Receivables aging and vendor payables</li><li>GST overview and reports</li></ul>
-          </div>
-          <div class="feature__visual fade" aria-hidden="true">
-            <div class="card finance">
-              <div class="finance__head"><b>Receivables aging</b><small>All clients</small></div>
-              <div class="bars">
-                <div class="bar"><span style="--h:82%"></span><small>0–30</small><b>₹5.4L</b></div>
-                <div class="bar"><span style="--h:46%"></span><small>31–60</small><b>₹2.1L</b></div>
-                <div class="bar"><span class="warn" style="--h:22%"></span><small>61–90</small><b>₹0.8L</b></div>
-                <div class="bar"><span class="late" style="--h:10%"></span><small>90+</small><b>₹0.3L</b></div>
-              </div>
-              <div class="inv"><span>INV-0318 · Bluepeak</span><i class="pill pill--green">Paid</i></div>
-              <div class="inv"><span>INV-0317 · Arcadia</span><i class="pill pill--amber">Partially paid</i></div>
-              <div class="inv"><span>INV-0315 · Orbitly</span><i class="pill pill--red">Overdue</i></div>
+            <h3>Invoices, payments and GST in one view.</h3>
+            <div class="bars" aria-hidden="true">
+              <div class="bar"><span style="--h:85%"></span><small>0–30</small></div>
+              <div class="bar"><span style="--h:48%"></span><small>31–60</small></div>
+              <div class="bar"><span class="warn" style="--h:24%"></span><small>61–90</small></div>
+              <div class="bar"><span class="late" style="--h:12%"></span><small>90+</small></div>
             </div>
-          </div>
+          </article>
+
+          <!-- Mobile -->
+          <article class="tile tile--dark fade">
+            <span class="tag tag--dark">Mobile app</span>
+            <h3>Install it on Android, iPhone and desktop.</h3>
+            <p>Update orders, check stock and share quotes on the go.</p>
+            <div class="phone-mini" aria-hidden="true"><div class="phone-mini__screen"><i></i><i></i><i class="s"></i><i></i></div></div>
+          </article>
+
+          <!-- More -->
+          <article class="tile tile--list fade">
+            <span class="tag">And much more</span>
+            <div class="mini-feat"><span class="ico"><svg width="20" height="20"><use href="#i-calendar"/></svg></span><div><h3>Campaigns</h3><p>Occasion, headcount, budget and curated picks.</p></div></div>
+            <div class="mini-feat"><span class="ico"><svg width="20" height="20"><use href="#i-box"/></svg></span><div><h3>Sample tracking</h3><p>Office, client or supplier — always know where.</p></div></div>
+            <div class="mini-feat"><span class="ico"><svg width="20" height="20"><use href="#i-truck"/></svg></span><div><h3>Vendors &amp; couriers</h3><p>Suppliers, printers and couriers with tracking.</p></div></div>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- ================= BUILT FOR GIFTING ================= -->
-    <section class="section section--muted">
+    <!-- ================= WORKFLOW (dark) ================= -->
+    <section class="section dark" id="workflow">
+      <div class="dark__glow" aria-hidden="true"></div>
       <div class="container">
         <div class="section-head center fade">
-          <p class="eyebrow">Built for gifting</p>
-          <h2>The details generic tools miss.</h2>
+          <span class="eyebrow eyebrow--dark">How it works</span>
+          <h2>Client brief to payment, <span class="grad grad--light">no re-typing.</span></h2>
+          <p class="lead">Each step picks up exactly where the last one left off.</p>
         </div>
-        <div class="grid6">
-          <div class="mini fade"><span class="ico"><svg width="20" height="20"><use href="#i-calendar"/></svg></span><h3>Campaigns</h3><p>Occasion, headcount, budget and curated picks for every gifting campaign.</p></div>
-          <div class="mini fade"><span class="ico"><svg width="20" height="20"><use href="#i-layers"/></svg></span><h3>Client catalogues</h3><p>Products and prices set per company, with company-level margins.</p></div>
-          <div class="mini fade"><span class="ico"><svg width="20" height="20"><use href="#i-checklist"/></svg></span><h3>Shortlist &amp; approve</h3><p>Clients pick gifts, request quotes and accept them themselves.</p></div>
-          <div class="mini fade"><span class="ico"><svg width="20" height="20"><use href="#i-box"/></svg></span><h3>Sample tracking</h3><p>Know where every sample is — office, client or supplier.</p></div>
-          <div class="mini fade"><span class="ico"><svg width="20" height="20"><use href="#i-image"/></svg></span><h3>Mockup approvals</h3><p>Share branding mockups with the client for sign-off before production.</p></div>
-          <div class="mini fade"><span class="ico"><svg width="20" height="20"><use href="#i-truck"/></svg></span><h3>Vendors &amp; couriers</h3><p>Suppliers, printers and couriers in one place, with shipment tracking.</p></div>
+        <ol class="flow">
+          <li class="fade"><span>01</span><b>Brief</b></li><li class="fade"><span>02</span><b>Catalogue</b></li><li class="fade"><span>03</span><b>Quotation</b></li><li class="fade"><span>04</span><b>Order</b></li><li class="fade"><span>05</span><b>Branding</b></li><li class="fade"><span>06</span><b>Dispatch</b></li><li class="fade"><span>07</span><b>Invoice</b></li><li class="fade"><span>08</span><b>Payment</b></li>
+        </ol>
+        <div class="flow__benefits">
+          <div class="benefit fade"><h3>Quote to order in one click</h3><p>Items, tax and prices carry straight through to the order and invoice.</p></div>
+          <div class="benefit fade"><h3>One record per order</h3><p>Costing, vendors, courier, mockups and invoice live together.</p></div>
+          <div class="benefit fade"><h3>Clients follow along</h3><p>Live order status in their own portal — fewer “any update?” calls.</p></div>
         </div>
       </div>
     </section>
 
-    <!-- ================= TEAMS ================= -->
+    <!-- ================= TEAMS + SECURITY ================= -->
     <section class="section" id="teams">
       <div class="container">
         <div class="section-head center fade">
-          <p class="eyebrow">For your teams</p>
-          <h2>Every team, one system.</h2>
+          <span class="eyebrow">For every team</span>
+          <h2>Every team, <span class="grad">one system.</span></h2>
         </div>
         <div class="teams">
-          <div class="team fade"><h3>Sales</h3><ul class="list"><li>Lead pipeline, cold to regular client</li><li>Requirements and briefs</li><li>Quotes: send, accept, convert</li><li>Goal tracker and activity log</li></ul></div>
-          <div class="team fade"><h3>Operations</h3><ul class="list"><li>Order board: list or kanban</li><li>Procurement to delivery stages</li><li>On track, at risk, delayed flags</li><li>Order costing and gross profit</li></ul></div>
-          <div class="team fade"><h3>Finance</h3><ul class="list"><li>Invoices and payment status</li><li>Receivables aging</li><li>Payables by vendor</li><li>GST overview and reports</li></ul></div>
-          <div class="team fade"><h3>Your clients</h3><ul class="list"><li>Own catalogue at agreed prices</li><li>Submit requirements</li><li>Accept or reject quotes</li><li>Track orders, get invoices</li></ul></div>
+          <div class="team fade"><span class="team__n">Sales</span><ul class="list"><li>Lead pipeline, cold to regular client</li><li>Requirements and briefs</li><li>Quotes: send, accept, convert</li><li>Goal tracker and activity log</li></ul></div>
+          <div class="team fade"><span class="team__n">Operations</span><ul class="list"><li>Order board: list or kanban</li><li>Procurement to delivery stages</li><li>On track, at risk, delayed flags</li><li>Order costing and gross profit</li></ul></div>
+          <div class="team fade"><span class="team__n">Finance</span><ul class="list"><li>Invoices and payment status</li><li>Receivables aging</li><li>Payables by vendor</li><li>GST overview and reports</li></ul></div>
+          <div class="team fade"><span class="team__n">Your clients</span><ul class="list"><li>Own catalogue at agreed prices</li><li>Submit requirements</li><li>Accept or reject quotes</li><li>Track orders, get invoices</li></ul></div>
         </div>
-        <div class="trust fade">
-          <div><svg width="20" height="20"><use href="#i-shield"/></svg><b>Role-based access</b><small>Admin, Sales, Operations, Accounts, Management and client users</small></div>
-          <div><svg width="20" height="20"><use href="#i-eye-off"/></svg><b>Costing stays private</b><small>Cost prices and margins never reach clients</small></div>
-          <div><svg width="20" height="20"><use href="#i-log"/></svg><b>Audit log</b><small>Every important change is recorded</small></div>
-          <div><svg width="20" height="20"><use href="#i-bell"/></svg><b>Email alerts</b><small>Teams and clients are notified at each step</small></div>
+        <div class="security fade">
+          <div><span class="ico ico--dark"><svg width="20" height="20"><use href="#i-shield"/></svg></span><b>Role-based access</b><small>Admin, Sales, Operations, Accounts, Management and client users</small></div>
+          <div><span class="ico ico--dark"><svg width="20" height="20"><use href="#i-eye-off"/></svg></span><b>Costing stays private</b><small>Cost prices and margins never reach clients</small></div>
+          <div><span class="ico ico--dark"><svg width="20" height="20"><use href="#i-log"/></svg></span><b>Audit log</b><small>Every important change is recorded</small></div>
+          <div><span class="ico ico--dark"><svg width="20" height="20"><use href="#i-bell"/></svg></span><b>Email alerts</b><small>Teams and clients notified at each step</small></div>
         </div>
       </div>
     </section>
 
-    <!-- ================= ONBOARDING ================= -->
-    <section class="section section--muted" id="onboarding">
-      <div class="container onboarding">
-        <div class="onboarding__copy fade">
-          <p class="eyebrow">Onboarding</p>
-          <h2>We set it up. You start selling.</h2>
-          <p class="lead">No do-it-yourself setup. We configure the platform around your business and train your team.</p>
-          <ol class="steps">
-            <li><span>1</span><div><b>Demo</b><small>See the platform running on real gifting workflows.</small></div></li>
-            <li><span>2</span><div><b>Map your process</b><small>We set up your stages, roles, catalogue and pricing.</small></div></li>
-            <li><span>3</span><div><b>Go live</b><small>Your team, clients and website on one system.</small></div></li>
-          </ol>
+    <!-- ================= COMPARISON ================= -->
+    <section class="section section--tint" id="compare">
+      <div class="container">
+        <div class="section-head center fade">
+          <span class="eyebrow">Why Corporate Gifting</span>
+          <h2>Built for gifting. <span class="grad">Not adapted to it.</span></h2>
         </div>
-        <div class="included fade">
-          <h3>Everything included</h3>
-          <ul class="list list--2">
-            <li>Website &amp; B2B portal</li><li>Mobile app (Android &amp; iPhone)</li><li>Your branding</li><li>Catalogue migration</li><li>Data onboarding</li><li>Client portal setup</li><li>Team training</li><li>12 months of support</li>
-          </ul>
-          <div class="included__note"><svg width="18" height="18"><use href="#i-cloud"/></svg> Hosted in the cloud on your own account — your data stays yours.</div>
-          <a href="#demo" class="btn btn--primary btn--block">Ask for pricing</a>
+        <div class="compare fade" role="region" aria-label="Comparison" tabindex="0">
+          <table>
+            <thead><tr><th scope="col"></th><th scope="col">Excel &amp; WhatsApp</th><th scope="col">Generic CRM</th><th scope="col" class="us"><span class="logo__mark logo__mark--sm"><svg width="14" height="14"><use href="#i-gift"/></svg></span> Corporate Gifting</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Quotes with GST and per-unit discounts</th><td><svg class="no" width="18" height="18"><use href="#i-x"/></svg></td><td>add-on</td><td class="us"><svg class="yes" width="18" height="18"><use href="#i-check"/></svg></td></tr>
+              <tr><th scope="row">Branded portal for each client</th><td><svg class="no" width="18" height="18"><use href="#i-x"/></svg></td><td><svg class="no" width="18" height="18"><use href="#i-x"/></svg></td><td class="us"><svg class="yes" width="18" height="18"><use href="#i-check"/></svg></td></tr>
+              <tr><th scope="row">Company-specific catalogue and pricing</th><td><svg class="no" width="18" height="18"><use href="#i-x"/></svg></td><td><svg class="no" width="18" height="18"><use href="#i-x"/></svg></td><td class="us"><svg class="yes" width="18" height="18"><use href="#i-check"/></svg></td></tr>
+              <tr><th scope="row">Mockup approvals and sample tracking</th><td><svg class="no" width="18" height="18"><use href="#i-x"/></svg></td><td><svg class="no" width="18" height="18"><use href="#i-x"/></svg></td><td class="us"><svg class="yes" width="18" height="18"><use href="#i-check"/></svg></td></tr>
+              <tr><th scope="row">Order stages from procurement to delivery</th><td>manual</td><td>custom setup</td><td class="us"><svg class="yes" width="18" height="18"><use href="#i-check"/></svg></td></tr>
+              <tr><th scope="row">Invoices, receivables and GST reports</th><td>separate tool</td><td>add-on</td><td class="us"><svg class="yes" width="18" height="18"><use href="#i-check"/></svg></td></tr>
+              <tr><th scope="row">B2B catalogue website included</th><td><svg class="no" width="18" height="18"><use href="#i-x"/></svg></td><td><svg class="no" width="18" height="18"><use href="#i-x"/></svg></td><td class="us"><svg class="yes" width="18" height="18"><use href="#i-check"/></svg></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PRICING / ONBOARDING ================= -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section-head center fade">
+          <span class="eyebrow">Pricing &amp; onboarding</span>
+          <h2>One setup. <span class="grad">Everything included.</span></h2>
+          <p class="lead">A one-time setup with a year of support included — then a simple yearly plan. No per-user fees.</p>
+        </div>
+        <div class="pricing">
+          <div class="plan fade">
+            <div class="plan__head">
+              <span class="badge"><svg width="12" height="12"><use href="#i-spark"/></svg> Complete platform</span>
+              <h3>Corporate Gifting Platform</h3>
+              <p>CRM, client portals, catalogue website and mobile app — set up for your business.</p>
+            </div>
+            <ul class="list list--2">
+              <li>Website &amp; B2B portal</li><li>Mobile app (Android &amp; iPhone)</li><li>Your branding</li><li>Catalogue migration</li><li>Data onboarding</li><li>Client portal setup</li><li>Team training</li><li>12 months of support</li>
+            </ul>
+            <div class="plan__foot">
+              <p><svg width="18" height="18"><use href="#i-cloud"/></svg> Hosted on your own cloud account — your data stays yours.</p>
+              <a href="#demo" class="btn btn--primary btn--lg">Get pricing on a demo <svg width="18" height="18"><use href="#i-arrow"/></svg></a>
+            </div>
+          </div>
+          <div class="steps fade">
+            <h3>Live in three steps</h3>
+            <ol>
+              <li><span>1</span><div><b>Demo</b><small>See the platform running on real gifting workflows.</small></div></li>
+              <li><span>2</span><div><b>Map your process</b><small>We set up your stages, roles, catalogue and pricing.</small></div></li>
+              <li><span>3</span><div><b>Go live</b><small>Your team, clients and website on one system.</small></div></li>
+            </ol>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- ================= FAQ ================= -->
-    <section class="section" id="faq">
+    <section class="section section--tint" id="faq">
       <div class="container faq">
         <div class="section-head fade">
-          <p class="eyebrow">FAQ</p>
-          <h2>Common questions.</h2>
-          <p class="lead">Have another question? <a href="#demo" class="link">Talk to us</a>.</p>
+          <span class="eyebrow">FAQ</span>
+          <h2>Questions, <span class="grad">answered.</span></h2>
+          <p class="lead">Something else on your mind? <a href="#demo" class="link">Ask us on a demo</a>.</p>
         </div>
         <div class="faq__list">
-          <details class="fade" open><summary>Who is Corporate Gifting for?</summary><p>Corporate gifting businesses of any size that sell branded gifts, hampers and merchandise to companies — and want their sales, operations, finance and clients on one system.</p></details>
-          <details class="fade"><summary>Can each corporate client have its own portal?</summary><p>Yes. Every client company gets its own branded portal with its own catalogue, prices, quotes, orders and documents. You control who can sign up using email-domain rules and approvals.</p></details>
+          <details class="fade" open><summary>Who is Corporate Gifting for?</summary><p>Corporate gifting businesses of any size that sell branded gifts, hampers and merchandise to companies — and want sales, operations, finance and clients on one system.</p></details>
+          <details class="fade"><summary>Can each corporate client have its own portal?</summary><p>Yes. Every client company gets its own branded portal with its own catalogue, prices, quotes, orders and documents. You control sign-ups with email-domain rules and approvals.</p></details>
           <details class="fade"><summary>Will my clients see my cost prices or margins?</summary><p>No. Costing, margins and vendor details stay inside your CRM. Clients only see the prices you set for them.</p></details>
-          <details class="fade"><summary>Does it work on mobile?</summary><p>Yes. The platform can be installed as an app on Android, iPhone and desktop, so your team can update orders on the go.</p></details>
-          <details class="fade"><summary>Can you move our existing catalogue and data?</summary><p>Yes. Catalogue migration and data onboarding are part of the setup, along with training for your team.</p></details>
-          <details class="fade"><summary>How long does setup take?</summary><p>It depends on the size of your catalogue and process. After the demo we map your workflow and share a go-live plan with clear dates.</p></details>
+          <details class="fade"><summary>Does it work on mobile?</summary><p>Yes. It installs as an app on Android, iPhone and desktop, so your team can update orders on the go.</p></details>
+          <details class="fade"><summary>Can you move our existing catalogue and data?</summary><p>Yes. Catalogue migration, data onboarding and team training are part of the setup.</p></details>
+          <details class="fade"><summary>How long does it take to go live?</summary><p>It depends on your catalogue and process. After the demo we map your workflow and share a go-live plan with clear dates.</p></details>
         </div>
       </div>
     </section>
 
-    <!-- ================= DEMO / CONTACT ================= -->
-    <section class="section demo" id="demo">
-      <div class="container demo__inner">
-        <div class="demo__copy fade">
-          <p class="eyebrow eyebrow--light">Book a demo</p>
+    <!-- ================= FINAL CTA ================= -->
+    <section class="cta">
+      <div class="container">
+        <div class="cta__box fade">
+          <div class="cta__glow" aria-hidden="true"></div>
           <h2>See your gifting business on one screen.</h2>
-          <p>A 30-minute walkthrough of the CRM, the client portal and the catalogue website, using real gifting workflows.</p>
-          <ul class="list list--light"><li>See quotes, orders and invoices connected</li><li>See what your clients will see</li><li>Get a go-live plan for your business</li></ul>
-        </div>
-        <div class="form-card fade">
-          <form id="demo-form" novalidate>
-            <div class="row2">
-              <div class="field"><label for="f-name">Full name *</label><input id="f-name" name="name" type="text" autocomplete="name" required /><small class="err"></small></div>
-              <div class="field"><label for="f-company">Company *</label><input id="f-company" name="company" type="text" autocomplete="organization" required /><small class="err"></small></div>
-            </div>
-            <div class="row2">
-              <div class="field"><label for="f-email">Work email *</label><input id="f-email" name="email" type="email" autocomplete="email" required /><small class="err"></small></div>
-              <div class="field"><label for="f-phone">WhatsApp number *</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required placeholder="+91" /><small class="err"></small></div>
-            </div>
-            <div class="field"><label for="f-size">Team size *</label>
-              <select id="f-size" name="team" required><option value="">Select</option><option>1 – 5</option><option>6 – 20</option><option>21 – 50</option><option>50+</option></select><small class="err"></small></div>
-            <div class="field"><label for="f-msg">What would you like to see?</label><textarea id="f-msg" name="message" rows="3"></textarea></div>
-            <button type="submit" class="btn btn--primary btn--lg btn--block">Book my demo</button>
-            <p class="form-note">We’ll reply within one working day. Your details stay private.</p>
-          </form>
-          <div class="form-done" hidden tabindex="-1">
-            <span class="form-done__icon"><svg width="28" height="28"><use href="#i-check"/></svg></span>
-            <h3>Thank you — we’ll be in touch.</h3>
-            <p>We’ll contact you within one working day to schedule your demo.</p>
+          <p>Book a free 30-minute demo and get a go-live plan for your business.</p>
+          <div class="cta__actions">
+            <a href="#demo" class="btn btn--white btn--lg">Book a free demo <svg width="18" height="18"><use href="#i-arrow"/></svg></a>
+            <a href="#features" class="btn btn--ghost-light btn--lg">Explore features</a>
           </div>
         </div>
       </div>
@@ -453,14 +519,15 @@
         <p>The all-in-one platform for corporate gifting businesses.</p>
       </div>
       <div class="footer__cols">
-        <div><h4>Platform</h4><a href="#platform">Gifting CRM</a><a href="#platform">Client portals</a><a href="#platform">B2B website</a></div>
-        <div><h4>Company</h4><a href="#workflow">How it works</a><a href="#onboarding">Onboarding</a><a href="#faq">FAQ</a></div>
-        <div><h4>Contact</h4><a href="#demo">Book a demo</a></div>
+        <div><h4>Platform</h4><a href="#platform">Gifting CRM</a><a href="#platform">Client portals</a><a href="#platform">B2B website</a><a href="#features">Mobile app</a></div>
+        <div><h4>Company</h4><a href="#workflow">How it works</a><a href="#compare">Why us</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></div>
+        <div><h4>Get started</h4><a href="#demo">Book a demo</a></div>
       </div>
     </div>
-    <div class="container footer__bottom"><span>© <span id="year"></span> Corporate Gifting. All rights reserved.</span></div>
+    <div class="container footer__bottom"><span>© <span id="year"></span> Corporate Gifting. All rights reserved.</span><span>Made for corporate gifting businesses in India</span></div>
   </footer>
 
+  <a href="#demo" class="sticky-cta">Book a free demo</a>
   <script src="/script.js" defer></script>
 </body>
 </html>

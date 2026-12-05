@@ -5,10 +5,39 @@
 
   const year = $('#year'); if (year) year.textContent = new Date().getFullYear();
 
-  // Header border on scroll
+  // Header border, showcase tilt, sticky mobile CTA
   const header = $('.header');
-  const onScroll = () => header.classList.toggle('is-scrolled', scrollY > 8);
-  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  const tilt = $('.showcase__frame');
+  const demoCard = $('#demo-card');
+  const sticky = $('.sticky-cta');
+  let ticking = false;
+  const onScroll = () => {
+    header.classList.toggle('is-scrolled', scrollY > 8);
+    if (tilt && !reduce) {
+      const r = tilt.getBoundingClientRect();
+      const p = Math.min(Math.max(1 - (r.top - innerHeight * 0.25) / (innerHeight * 0.65), 0), 1);
+      tilt.style.transform = `rotateX(${(14 * (1 - p)).toFixed(2)}deg) scale(${(0.96 + 0.04 * p).toFixed(3)})`;
+    }
+    if (sticky && demoCard) {
+      const r = demoCard.getBoundingClientRect();
+      sticky.classList.toggle('is-shown', r.bottom < 0);
+    }
+    ticking = false;
+  };
+  addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
+  onScroll();
+
+  // Count-up stats
+  const counters = $$('[data-count]');
+  if ('IntersectionObserver' in window && !reduce) {
+    const co = new IntersectionObserver(es => es.forEach(e => {
+      if (!e.isIntersecting) return;
+      const el = e.target, target = +el.dataset.count, t0 = performance.now();
+      const step = now => { const p = Math.min((now - t0) / 1200, 1); el.textContent = Math.max(1, Math.round(target * (1 - Math.pow(1 - p, 3)))); if (p < 1) requestAnimationFrame(step); };
+      el.textContent = '0'; requestAnimationFrame(step); co.unobserve(el);
+    }), { threshold: 0.6 });
+    counters.forEach(c => co.observe(c));
+  }
 
   // Mobile menu
   const btn = $('.menu-btn'), nav = $('#mobile-nav');
@@ -19,9 +48,6 @@
     addEventListener('keydown', e => { if (e.key === 'Escape') set(false); });
     matchMedia('(min-width: 1081px)').addEventListener('change', e => { if (e.matches) set(false); });
   }
-
-  // Workflow step order for animation
-  $$('.flow li').forEach((li, i) => li.style.setProperty('--n', i));
 
   // Fade-in on scroll (gentle stagger among siblings)
   const fades = $$('.fade');
@@ -54,7 +80,7 @@
     name: v => v.trim().length >= 2 || 'Please enter your name',
     company: v => v.trim().length >= 2 || 'Please enter your company name',
     email: v => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()) || 'Please enter a valid email',
-    phone: v => v.replace(/\D/g, '').length >= 10 || 'Please enter a valid WhatsApp number',
+    phone: v => v.replace(/\D/g, '').length === 10 || 'Please enter a 10-digit WhatsApp number',
     team: v => !!v || 'Please select your team size',
   };
   const fields = $$('input, select', form).filter(i => rules[i.name]);
