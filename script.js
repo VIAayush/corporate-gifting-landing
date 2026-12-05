@@ -27,6 +27,44 @@
   addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
   onScroll();
 
+  /* ---------- Hover polish (mouse only) ---------- */
+  const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  if (fine && !reduce) {
+    // Sliding pill behind nav links
+    const nav = $('.nav'), pill = $('.nav__pill');
+    if (nav && pill) {
+      const moveTo = a => {
+        const nr = nav.getBoundingClientRect(), r = a.getBoundingClientRect();
+        pill.style.width = `${r.width}px`;
+        pill.style.transform = `translateX(${r.left - nr.left - 5}px)`;
+        pill.style.left = '5px';
+        pill.classList.add('is-on');
+      };
+      $$('a', nav).forEach(a => a.addEventListener('pointerenter', () => moveTo(a)));
+      nav.addEventListener('pointerleave', () => {
+        const active = $('a.is-active', nav);
+        if (active) moveTo(active); else pill.classList.remove('is-on');
+      });
+    }
+    // Soft light that follows the cursor inside red buttons
+    $$('.btn--red').forEach(b => b.addEventListener('pointermove', e => {
+      const r = b.getBoundingClientRect();
+      b.style.setProperty('--bx', `${e.clientX - r.left}px`);
+      b.style.setProperty('--by', `${e.clientY - r.top}px`);
+    }));
+    // Gentle parallax on the hero product photo
+    const vis = $('[data-parallax]');
+    if (vis) {
+      const layers = $$('[data-depth]', vis);
+      vis.addEventListener('pointermove', e => {
+        const r = vis.getBoundingClientRect();
+        const x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+        layers.forEach(l => { const d = +l.dataset.depth; l.style.transform = `translate(${(x * d).toFixed(1)}px, ${(y * d).toFixed(1)}px)${l.classList.contains('tagpin') ? ' rotate(-6deg)' : ''}`; });
+      });
+      vis.addEventListener('pointerleave', () => layers.forEach(l => { l.style.transform = ''; }));
+    }
+  }
+
   // Count-up stats
   const counters = $$('[data-count]');
   if ('IntersectionObserver' in window && !reduce) {
