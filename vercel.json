@@ -19,7 +19,7 @@
       ]
     },
     {
-      "source": "/(styles.css|script.js|favicon.svg)",
+      "source": "/(styles.css|script.js|favicon.svg|favicon.ico|favicon-32.png|apple-touch-icon.png)",
       "headers": [
         {
           "key": "Cache-Control",
