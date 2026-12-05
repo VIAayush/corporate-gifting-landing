@@ -99,6 +99,9 @@
         <div class="hero__copy">
           <a href="#platform" class="announce fade"><span class="announce__tag">New</span> Branded client portals with mockup approvals <svg width="14" height="14"><use href="#i-arrow"/></svg></a>
           <h1 class="fade">Run your entire gifting business on <span class="grad">one platform.</span></h1>
+          <p class="rotator fade" aria-label="One place for quotations, orders, mockups, samples, invoices and client portals">One place for
+            <span class="rotator__box" aria-hidden="true"><span class="rotator__list"><b>quotations</b><b>orders</b><b>mockups</b><b>samples</b><b>invoices</b><b>client portals</b><b>quotations</b></span></span>
+          </p>
           <p class="hero__lead fade">A gifting CRM for your team, a branded portal for every corporate client and a B2B catalogue website for new buyers — from client brief to payment, connected.</p>
           <ul class="hero__points fade">
             <li><span><svg width="14" height="14"><use href="#i-check"/></svg></span>Quotes, orders, samples, vendors and invoices in one place</li>
@@ -159,14 +162,15 @@
               <div class="app__main">
                 <div class="app__head"><div><b>Good morning, Ananya</b><small>Here’s your gifting business today</small></div><span class="chip">December</span></div>
                 <div class="kpis">
-                  <div class="kpi"><small>Open quotes</small><b>18</b><em class="up">₹14.2L pipeline</em></div>
-                  <div class="kpi"><small>Active orders</small><b>27</b><em>6 in production</em></div>
+                  <div class="kpi"><small>Open quotes</small><b data-live="18:17">18</b><em class="up">₹14.2L pipeline</em></div>
+                  <div class="kpi"><small>Active orders</small><b data-live="27:28">27</b><em>6 in production</em></div>
                   <div class="kpi"><small>Delivered this month</small><b>41</b><em class="up">96% on time</em></div>
                   <div class="kpi"><small>Receivables</small><b>₹8.6L</b><em class="warn">3 overdue</em></div>
                 </div>
                 <div class="app__cols">
                   <div class="table">
                     <div class="table__row table__row--head"><span>Order</span><span>Client</span><span>Stage</span><span>Value</span></div>
+                    <div class="table__row table__row--new"><span>SO-1043</span><span>Northwind Labs</span><span><i class="pill pill--blue">Order received</i></span><span>₹3,22,848</span></div>
                     <div class="table__row"><span>SO-1042</span><span>Northwind Labs</span><span><i class="pill pill--violet">Mockup</i></span><span>₹2,18,300</span></div>
                     <div class="table__row"><span>SO-1041</span><span>Bluepeak Fintech</span><span><i class="pill pill--amber">Production</i></span><span>₹95,875</span></div>
                     <div class="table__row"><span>SO-1039</span><span>Arcadia Tech</span><span><i class="pill pill--blue">Dispatch</i></span><span>₹56,640</span></div>
@@ -186,13 +190,42 @@
               </div>
             </div>
           </div>
-          <div class="float-card float-card--a">
-            <span class="float-card__icon float-card__icon--green"><svg width="16" height="16"><use href="#i-check"/></svg></span>
-            <div><b>Quote Q-2058 accepted</b><small>Order SO-1043 created automatically</small></div>
+          <!-- Toast inside the dashboard -->
+          <div class="toast">
+            <span class="toast__icon"><svg width="16" height="16"><use href="#i-check"/></svg></span>
+            <div><b>Quote Q-2058 accepted by Northwind</b><small>Order SO-1043 created automatically</small></div>
           </div>
-          <div class="float-card float-card--b">
-            <img src="https://images.unsplash.com/photo-1674620213535-9b2a2553ef40?auto=format&fit=crop&w=120&h=120&q=70" alt="" loading="lazy" decoding="async" width="40" height="40" />
-            <div><b>Northwind approved the mockup</b><small>via their client portal · 2m ago</small></div>
+
+          <!-- Phone: client portal -->
+          <div class="phone">
+            <div class="phone__notch"></div>
+            <div class="phone__screen">
+              <div class="phone__top"><span class="portal__logo">N</span><div><b>Northwind Labs</b><small>Client portal</small></div></div>
+              <div class="pq">
+                <div class="pq__head"><small>Quotation</small><b>Q-2058 · Welcome kits</b></div>
+                <div class="pq__items">
+                  <div class="pq__item"><img src="https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=96&h=96&q=70" alt="" /><span>Canvas tote<small>200 units</small></span></div>
+                  <div class="pq__item"><img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=96&h=96&q=70" alt="" /><span>Steel bottle<small>200 units</small></span></div>
+                  <div class="pq__item"><img src="https://images.unsplash.com/photo-1471107340929-a87cd0f5b5f3?auto=format&fit=crop&w=96&h=96&q=70" alt="" /><span>Notebook set<small>200 units</small></span></div>
+                </div>
+                <div class="pq__total"><span>Total incl. GST</span><b>₹3,22,848</b></div>
+                <div class="pq__mock"><img src="https://images.unsplash.com/photo-1516390118834-21602d501886?auto=format&fit=crop&w=300&h=140&q=70" alt="" /><span><i class="pill pill--green">Mockup approved</i></span></div>
+                <div class="pq__actions"><span class="pq__ghost">Request changes</span><span class="pq__accept"><em class="t1">Accept quote</em><em class="t2"><svg width="14" height="14"><use href="#i-check"/></svg> Accepted</em></span></div>
+              </div>
+              <svg class="cursor" width="26" height="26" viewBox="0 0 24 24"><path d="M5 3l14 8-6 1.6L10 19z" fill="#0B1220" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg>
+              <span class="ripple"></span>
+            </div>
+          </div>
+
+          <!-- Live activity feed -->
+          <div class="feed">
+            <span class="feed__live"><i></i> Live</span>
+            <div class="feed__list">
+              <div class="feed__item is-on"><img src="https://images.unsplash.com/photo-1674620213535-9b2a2553ef40?auto=format&fit=crop&w=80&h=80&q=70" alt="" /><div><b>New enquiry from website</b><small>Arcadia Tech · 150 Diwali hampers</small></div></div>
+              <div class="feed__item"><img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=80&h=80&q=70" alt="" /><div><b>Quote Q-2061 sent</b><small>Bluepeak Fintech · ₹1,84,200</small></div></div>
+              <div class="feed__item"><img src="https://images.unsplash.com/photo-1773450970904-33e29acd047e?auto=format&fit=crop&w=80&h=80&q=70" alt="" /><div><b>SO-1039 dispatched</b><small>Arcadia Tech · 18 cities</small></div></div>
+              <div class="feed__item"><img src="https://images.unsplash.com/photo-1608755728617-aefab37d2edd?auto=format&fit=crop&w=80&h=80&q=70" alt="" /><div><b>Payment received</b><small>Fernway Pharma · INV-0316</small></div></div>
+            </div>
           </div>
         </div>
       </div>
@@ -207,6 +240,11 @@
         <div class="stat fade"><b data-count="1">1</b><span>record per order — nothing re-typed</span></div>
       </div>
     </section>
+
+    <!-- ================= CAPABILITY MARQUEE ================= -->
+    <div class="marquee" aria-label="Everything included">
+      <div class="marquee__track"><span><svg width="14" height="14"><use href="#i-spark"/></svg>Leads</span><span><svg width="14" height="14"><use href="#i-spark"/></svg>Requirements</span><span><svg width="14" height="14"><use href="#i-spark"/></svg>Campaigns</span><span><svg width="14" height="14"><use href="#i-spark"/></svg>Client catalogues</span><span><svg width="14" height="14"><use href="#i-spark"/></svg>Quotations</span><span><svg width="14" height="14"><use href="#i-spark"/></svg>Mockup approvals</span><span><svg width="14" height="14"><use href="#i-spark"/></svg>Sample tracking</span><span><svg width="14" height="14"><use href="#i-spark"/></svg>Vendors</span><span><svg width="14" height="14"><use href="#i-spark"/></svg>Printers</span><span><svg width="14" height="14"><use href="#i-spark"/></svg>Couriers</span><span><svg width="14" height="14"><use href="#i-spark"/></svg>Order board</span><span><svg width="14" height="14"><use href="#i-spark"/></svg>Invoices</span><span><svg width="14" height="14"><use href="#i-spark"/></svg>Payments</span><span><svg width="14" height="14"><use href="#i-spark"/></svg>Receivables</span><span><svg width="14" height="14"><use href="#i-spark"/></svg>GST reports</span><span><svg width="14" height="14"><use href="#i-spark"/></svg>Client portals</span><span><svg width="14" height="14"><use href="#i-spark"/></svg>Catalogue website</span><span><svg width="14" height="14"><use href="#i-spark"/></svg>Mobile app</span><span aria-hidden="true"><svg width="14" height="14"><use href="#i-spark"/></svg>Leads</span><span aria-hidden="true"><svg width="14" height="14"><use href="#i-spark"/></svg>Requirements</span><span aria-hidden="true"><svg width="14" height="14"><use href="#i-spark"/></svg>Campaigns</span><span aria-hidden="true"><svg width="14" height="14"><use href="#i-spark"/></svg>Client catalogues</span><span aria-hidden="true"><svg width="14" height="14"><use href="#i-spark"/></svg>Quotations</span><span aria-hidden="true"><svg width="14" height="14"><use href="#i-spark"/></svg>Mockup approvals</span><span aria-hidden="true"><svg width="14" height="14"><use href="#i-spark"/></svg>Sample tracking</span><span aria-hidden="true"><svg width="14" height="14"><use href="#i-spark"/></svg>Vendors</span><span aria-hidden="true"><svg width="14" height="14"><use href="#i-spark"/></svg>Printers</span><span aria-hidden="true"><svg width="14" height="14"><use href="#i-spark"/></svg>Couriers</span><span aria-hidden="true"><svg width="14" height="14"><use href="#i-spark"/></svg>Order board</span><span aria-hidden="true"><svg width="14" height="14"><use href="#i-spark"/></svg>Invoices</span><span aria-hidden="true"><svg width="14" height="14"><use href="#i-spark"/></svg>Payments</span><span aria-hidden="true"><svg width="14" height="14"><use href="#i-spark"/></svg>Receivables</span><span aria-hidden="true"><svg width="14" height="14"><use href="#i-spark"/></svg>GST reports</span><span aria-hidden="true"><svg width="14" height="14"><use href="#i-spark"/></svg>Client portals</span><span aria-hidden="true"><svg width="14" height="14"><use href="#i-spark"/></svg>Catalogue website</span><span aria-hidden="true"><svg width="14" height="14"><use href="#i-spark"/></svg>Mobile app</span></div>
+    </div>
 
     <!-- ================= BEFORE / AFTER ================= -->
     <section class="section" id="problem">

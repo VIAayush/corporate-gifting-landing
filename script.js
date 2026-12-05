@@ -73,6 +73,77 @@
     targets.forEach(t => so.observe(t));
   }
 
+  /* ---------- Hero live demo: quote accepted → order created ---------- */
+  const frame = $('.showcase__frame');
+  if (frame && !reduce) {
+    const lives = $$('[data-live]', frame);
+    const setLive = on => lives.forEach(el => { const [a, b] = el.dataset.live.split(':'); el.textContent = on ? b : a; });
+    const steps = [
+      [0, () => { frame.classList.remove('s1', 's2', 's3', 's4'); setLive(false); }],
+      [1400, () => frame.classList.add('s1')],
+      [2700, () => frame.classList.add('s2')],
+      [3300, () => { frame.classList.remove('s1'); frame.classList.add('s3'); }],
+      [4100, () => { frame.classList.remove('s2'); frame.classList.add('s4'); setLive(true); }],
+      [8600, () => frame.classList.remove('s3')],
+    ];
+    const LOOP = 10500;
+    let timers = [], running = false;
+    const play = () => { steps.forEach(([t, fn]) => timers.push(setTimeout(fn, t))); timers.push(setTimeout(play, LOOP)); };
+    const stop = () => { timers.forEach(clearTimeout); timers = []; };
+    new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting && !running) { running = true; play(); }
+      else if (!e.isIntersecting && running) { running = false; stop(); }
+    }), { threshold: 0.25 }).observe(frame);
+  }
+
+  /* ---------- Live activity feed ---------- */
+  const feedItems = $$('.feed__item');
+  if (feedItems.length > 1 && !reduce) {
+    let fi = 0;
+    setInterval(() => {
+      const cur = feedItems[fi]; fi = (fi + 1) % feedItems.length; const next = feedItems[fi];
+      cur.classList.remove('is-on'); cur.classList.add('is-out');
+      next.classList.remove('is-out'); next.classList.add('is-on');
+      setTimeout(() => cur.classList.remove('is-out'), 600);
+    }, 3200);
+  }
+
+  /* ---------- Cursor spotlight + 3D tilt (mouse only) ---------- */
+  const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  if (fine && !reduce) {
+    $$('.tile, .door, .team, .benefit, .price, .ba__col, .plan, .steps, .mini, .stat').forEach(el => {
+      el.classList.add('spot');
+      el.addEventListener('pointermove', e => {
+        const r = el.getBoundingClientRect();
+        el.style.setProperty('--mx', `${e.clientX - r.left}px`);
+        el.style.setProperty('--my', `${e.clientY - r.top}px`);
+      });
+    });
+    $$('.tile, .door').forEach(el => {
+      el.addEventListener('pointerenter', () => { el.style.transition = 'transform .2s ease-out, box-shadow .3s'; });
+      el.addEventListener('pointermove', e => {
+        const r = el.getBoundingClientRect();
+        const x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+        el.style.transform = `perspective(1000px) rotateX(${(-y * 4).toFixed(2)}deg) rotateY(${(x * 5).toFixed(2)}deg) translateY(-4px)`;
+      });
+      el.addEventListener('pointerleave', () => { el.style.transition = 'transform .6s cubic-bezier(.22,.7,.2,1), box-shadow .3s'; el.style.transform = ''; });
+    });
+    const hero = $('.hero'), heroBg = $('.hero__bg');
+    if (hero && heroBg) hero.addEventListener('pointermove', e => {
+      const r = heroBg.getBoundingClientRect();
+      heroBg.style.setProperty('--hx', `${e.clientX - r.left}px`);
+      heroBg.style.setProperty('--hy', `${e.clientY - r.top}px`);
+    });
+  }
+
+  /* ---------- Workflow progress line ---------- */
+  const flow = $('.flow');
+  if (flow) {
+    const flowSteps = $$('li', flow);
+    const update = () => flow.style.setProperty('--fill', (flowSteps.filter(li => li.classList.contains('is-visible')).length - 1) / (flowSteps.length - 1));
+    new MutationObserver(update).observe(flow, { subtree: true, attributes: true, attributeFilter: ['class'] });
+  }
+
   // Demo form — validates and confirms. Not connected to a backend yet (see README).
   const form = $('#demo-form');
   if (!form) return;
