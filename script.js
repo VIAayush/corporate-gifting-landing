@@ -7,7 +7,7 @@
 
   // Header border, showcase tilt, sticky mobile CTA
   const header = $('.header');
-  const tilt = $('.showcase__frame');
+  const tilt = null;
   const demoCard = $('#demo-card');
   const sticky = $('.sticky-cta');
   let ticking = false;
@@ -106,42 +106,6 @@
       next.classList.remove('is-out'); next.classList.add('is-on');
       setTimeout(() => cur.classList.remove('is-out'), 600);
     }, 3200);
-  }
-
-  /* ---------- Cursor spotlight + 3D tilt (mouse only) ---------- */
-  const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
-  if (fine && !reduce) {
-    $$('.tile, .door, .team, .benefit, .price, .ba__col, .plan, .steps, .mini, .stat').forEach(el => {
-      el.classList.add('spot');
-      el.addEventListener('pointermove', e => {
-        const r = el.getBoundingClientRect();
-        el.style.setProperty('--mx', `${e.clientX - r.left}px`);
-        el.style.setProperty('--my', `${e.clientY - r.top}px`);
-      });
-    });
-    $$('.tile, .door').forEach(el => {
-      el.addEventListener('pointerenter', () => { el.style.transition = 'transform .2s ease-out, box-shadow .3s'; });
-      el.addEventListener('pointermove', e => {
-        const r = el.getBoundingClientRect();
-        const x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
-        el.style.transform = `perspective(1000px) rotateX(${(-y * 4).toFixed(2)}deg) rotateY(${(x * 5).toFixed(2)}deg) translateY(-4px)`;
-      });
-      el.addEventListener('pointerleave', () => { el.style.transition = 'transform .6s cubic-bezier(.22,.7,.2,1), box-shadow .3s'; el.style.transform = ''; });
-    });
-    const hero = $('.hero'), heroBg = $('.hero__bg');
-    if (hero && heroBg) hero.addEventListener('pointermove', e => {
-      const r = heroBg.getBoundingClientRect();
-      heroBg.style.setProperty('--hx', `${e.clientX - r.left}px`);
-      heroBg.style.setProperty('--hy', `${e.clientY - r.top}px`);
-    });
-  }
-
-  /* ---------- Workflow progress line ---------- */
-  const flow = $('.flow');
-  if (flow) {
-    const flowSteps = $$('li', flow);
-    const update = () => flow.style.setProperty('--fill', (flowSteps.filter(li => li.classList.contains('is-visible')).length - 1) / (flowSteps.length - 1));
-    new MutationObserver(update).observe(flow, { subtree: true, attributes: true, attributeFilter: ['class'] });
   }
 
   // Demo form — validates and confirms. Not connected to a backend yet (see README).
