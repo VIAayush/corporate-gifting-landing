@@ -364,7 +364,7 @@ svg { flex: none; }
 .compare thead th { font-size: 14px; font-weight: 700; color: var(--muted); }
 .compare tbody th { text-align: left; font-weight: 600; color: var(--ink); }
 .compare td { color: var(--muted); font-size: 14px; }
-.compare .us { background: var(--primary-50); color: var(--ink); }
+.compare .us { background: var(--primary-50); color: var(--ink); box-shadow: inset 1px 0 0 var(--primary-100), inset -1px 0 0 var(--primary-100); }
 .compare thead .us { color: var(--ink); }
 .compare .yes { color: #fff; background: var(--grad); border-radius: 50%; padding: 3px; width: 24px; height: 24px; }
 .compare .no { color: #B7BDCC; }
@@ -500,6 +500,25 @@ svg { flex: none; }
   .sticky-cta { display: block; position: fixed; left: 16px; right: 16px; bottom: 14px; z-index: 90; text-align: center; padding: 15px; border-radius: 14px; font-weight: 700; color: #fff; background: linear-gradient(135deg, #4B68FF, #6A4DFF); box-shadow: 0 14px 30px -10px rgba(59,91,255,.8); transform: translateY(150%); transition: transform .35s var(--ease); }
   .sticky-cta.is-shown { transform: none; }
   .footer { padding-bottom: 96px; }
+}
+/* ---------- Review fixes ---------- */
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.compare__hint { display: none; }
+@media (max-width: 1100px) {
+  .form-card { max-width: none; }
+}
+@media (max-width: 760px) {
+  /* Comparison: sticky first column + swipe hint */
+  .compare table { min-width: 600px; }
+  .compare tbody th, .compare thead th:first-child { position: sticky; left: 0; z-index: 1; background: #fff; min-width: 170px; max-width: 190px; box-shadow: 1px 0 0 var(--line); }
+  .compare th, .compare td { padding: 14px 12px; font-size: 13.5px; }
+  .compare__hint { display: flex; align-items: center; justify-content: center; gap: 6px; margin-top: 12px; font-size: 13px; color: var(--muted); }
+  /* Teams: horizontal swipe cards to shorten the page */
+  .teams { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px; margin-inline: -16px; padding: 4px 16px 16px; scrollbar-width: none; }
+  .teams::-webkit-scrollbar { display: none; }
+  .team { flex: 0 0 82%; scroll-snap-align: start; }
+  .flow__benefits { gap: 12px; }
+  .benefit { padding: 20px; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }

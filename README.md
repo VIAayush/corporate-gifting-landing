@@ -9,6 +9,8 @@ It's a static site (HTML, CSS and plain JavaScript) with no build step, deployed
 - `styles.css`: design tokens (colours, font) at the top in `:root`
 - `script.js`: header, mobile menu, scroll fade-ins and demo form validation
 - `vercel.json`: security headers and clean URLs
+- `404.html`: page shown for unknown links
+- `og-image.png`: preview image used when the link is shared
 
 ## Before launch
 - **Demo form:** it validates the fields and shows a thank-you message, but it doesn't send the details anywhere yet. Connect it to the CRM, an email service or a webhook in `script.js`.

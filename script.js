@@ -103,7 +103,8 @@
     if (first) { first.focus(); return; }
     const submit = $('button[type="submit"]', form);
     submit.classList.add('is-loading');
-    window.dispatchEvent(new CustomEvent('lead:submitted', { detail: Object.fromEntries(new FormData(form)) }));
+    const isBot = form.website && form.website.value.trim() !== '';
+    if (!isBot) window.dispatchEvent(new CustomEvent('lead:submitted', { detail: Object.fromEntries(new FormData(form)) }));
     setTimeout(() => {
       form.hidden = true;
       const done = $('.form-done'); done.hidden = false; done.focus();
