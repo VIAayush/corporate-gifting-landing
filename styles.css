@@ -371,11 +371,23 @@ svg { flex: none; }
 .compare tr:last-child th, .compare tr:last-child td { border-bottom: 0; }
 
 /* Pricing */
-.pricing { display: grid; grid-template-columns: 1.35fr 1fr; gap: 22px; align-items: stretch; }
+.pricing { display: grid; grid-template-columns: 1.35fr 1fr; gap: 22px; align-items: start; }
 .plan { position: relative; padding: 36px; border-radius: var(--radius-lg); background: #fff; border: 1px solid var(--primary-100); box-shadow: var(--shadow-lg); overflow: hidden; }
 .plan::before { content: ""; position: absolute; inset: 0 0 auto; height: 5px; background: var(--grad); }
 .plan__head h3 { font-size: 1.7rem; margin: 14px 0 6px; }
 .plan__head p { margin-bottom: 26px; }
+.price-grid { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 12px; margin-bottom: 26px; }
+.price { display: grid; gap: 4px; align-content: start; padding: 18px; border-radius: 16px; border: 1px solid var(--line); background: var(--tint); }
+.price small { font-size: 12.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.price b { font-size: 1.7rem; font-weight: 800; letter-spacing: -.03em; color: var(--ink); line-height: 1.15; }
+.price b em { font-style: normal; font-size: 14px; font-weight: 600; color: var(--muted); letter-spacing: 0; margin-left: 2px; }
+.price span { font-size: 13.5px; color: var(--text); line-height: 1.45; }
+.price--main { background: var(--navy); border-color: var(--navy); }
+.price--main small { color: #9DB0FF; }
+.price--main b { font-size: 2rem; background: linear-gradient(100deg, #fff, #C9D3FF); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.price--main span { color: #C6CEE6; }
+.plan__inc { font-weight: 700; color: var(--ink); margin-bottom: 14px; }
+@media (max-width: 600px) { .price-grid { grid-template-columns: 1fr; } }
 .plan__foot { display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; margin-top: 30px; padding-top: 24px; border-top: 1px solid var(--line); }
 .plan__foot p { margin: 0; display: flex; gap: 8px; align-items: center; font-size: 14.5px; max-width: 300px; }
 .plan__foot svg { color: var(--primary); }
