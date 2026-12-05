@@ -27,6 +27,51 @@
   addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
   onScroll();
 
+  /* ---------- Premium layout interactions ---------- */
+  // Hero image settles in
+  requestAnimationFrame(() => $('.hero__right')?.classList.add('is-in'));
+
+  // Expanding platform panels (hover on desktop, tap/focus anywhere)
+  const panels = $$('.panel');
+  const openPanel = p => panels.forEach(x => x.classList.toggle('is-open', x === p));
+  panels.forEach(p => {
+    p.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') openPanel(p); });
+    p.addEventListener('click', () => openPanel(p));
+    p.addEventListener('focus', () => openPanel(p));
+  });
+
+  // Sticky scroll story: swap the pinned photo as each feature step comes into view
+  const steps = $$('.story-scroll .step');
+  const medias = $$('.story-scroll .media');
+  const dots = $$('.media-progress i');
+  const setStep = n => {
+    steps.forEach(s => s.classList.toggle('is-on', +s.dataset.step === n));
+    medias.forEach(m => m.classList.toggle('is-on', +m.dataset.step === n));
+    dots.forEach((d, i) => d.classList.toggle('on', i <= n));
+  };
+  if (steps.length && 'IntersectionObserver' in window) {
+    const so = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) setStep(+e.target.dataset.step); }), { rootMargin: '-45% 0px -45% 0px' });
+    steps.forEach(s => so.observe(s));
+    setStep(0);
+  }
+
+  // Timeline progress + story band parallax
+  const tl = $('.timeline'), tlItems = $$('.timeline li'), bandImg = $('.story-band__img');
+  const onScroll2 = () => {
+    if (tl) {
+      const r = tl.getBoundingClientRect();
+      const p = Math.min(Math.max((innerHeight * 0.85 - r.top) / (innerHeight * 0.6), 0), 1);
+      tl.style.setProperty('--p', p.toFixed(3));
+      tlItems.forEach((li, i) => li.classList.toggle('done', p >= i / (tlItems.length - 1) - 0.001));
+    }
+    if (bandImg && !reduce) {
+      const r = bandImg.parentElement.getBoundingClientRect();
+      if (r.bottom > 0 && r.top < innerHeight) bandImg.style.transform = `translateY(${(-(r.top / innerHeight) * 60 - 40).toFixed(1)}px)`;
+    }
+  };
+  addEventListener('scroll', () => requestAnimationFrame(onScroll2), { passive: true });
+  onScroll2();
+
   /* ---------- Hover polish (mouse only) ---------- */
   const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
   if (fine && !reduce) {
